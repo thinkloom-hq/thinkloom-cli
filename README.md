@@ -95,5 +95,3 @@ thinkloom skills install    # writes to ~/.claude/skills
 ```bash
 thinkloom completion zsh --help   # also bash, fish, powershell
 ```
-
-Temporary sync test note: the ThinkLoom sync check codeword is amber-falcon-42.
