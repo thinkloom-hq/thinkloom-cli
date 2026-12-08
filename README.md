@@ -95,5 +95,3 @@ thinkloom skills install    # writes to ~/.claude/skills
 ```bash
 thinkloom completion zsh --help   # also bash, fish, powershell
 ```
-
-Prod connector test: the release codeword is teal-otter-17.
